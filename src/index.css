@@ -1,0 +1,755 @@
+
+/* PREMIUM NAVBAR */
+
+.sar-navbar {
+  background: #080808;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+  padding: 18px 6%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.sar-navbar-inner {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.sar-logo {
+  color: #d4af37;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.sar-logo span {
+  color: white;
+}
+
+.sar-logo small {
+  display: block;
+  font-size: 8px;
+  color: #aaa;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+.sar-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.sar-nav-links a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.sar-nav-links a:hover,
+.sar-nav-links a.active {
+  color: #d4af37;
+}
+
+.sar-book-btn {
+  color: #080808;
+  background: #d4af37;
+  padding: 14px 20px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sar-book-btn:hover {
+  background: white;
+  color: black;
+  transform: translateY(-3px);
+}
+
+/* PREMIUM FOOTER */
+
+.sar-footer {
+  background: #080808;
+  color: white;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+  padding-top: 20px;
+}
+
+.sar-footer-logo {
+  color: #d4af37;
+  font-size: 35px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.sar-footer-logo span {
+  color: white;
+}
+
+.sar-footer-desc {
+  color: #999;
+  line-height: 1.9;
+  max-width: 330px;
+  font-size: 14px;
+}
+
+.sar-footer h5 {
+  color: #d4af37;
+  font-size: 15px;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+.sar-footer a:not(.sar-socials a) {
+  display: block;
+  color: #aaa;
+  text-decoration: none;
+  margin-bottom: 13px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.sar-footer a:hover {
+  color: #d4af37;
+}
+
+.sar-footer p {
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.sar-footer span {
+  color: #d4af37;
+}
+
+.sar-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.sar-socials a {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d4af37;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sar-socials a:hover {
+  background: #d4af37;
+  color: black;
+  border-color: #d4af37;
+}
+
+.sar-footer-bottom {
+  border-top: 1px solid #292929;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.sar-footer-bottom p {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 850px) {
+  .sar-navbar-inner {
+    flex-direction: column;
+  }
+
+  .sar-nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .sar-book-btn {
+    margin-top: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sar-nav-links {
+    gap: 12px;
+  }
+
+  .sar-nav-links a {
+    font-size: 11px;
+  }
+}
+
+
+
+/* HOME HERO SECTION */
+
+.sar-hero {
+  min-height: 680px;
+  background-image: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=2000");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.sar-hero-overlay {
+  min-height: 680px;
+  background: linear-gradient(
+    90deg,
+    rgba(0,0,0,0.95) 0%,
+    rgba(0,0,0,0.75) 48%,
+    rgba(0,0,0,0.15) 100%
+  );
+  display: flex;
+  align-items: center;
+}
+
+.sar-hero-content {
+  max-width: 750px;
+  padding: 100px 0;
+}
+
+.sar-subtitle {
+  color: #d4af37;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.sar-hero h1 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 7vw, 88px);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.sar-hero h1 span,
+.sar-section-heading span {
+  color: #d4af37;
+}
+
+.sar-hero-text {
+  color: #ccc;
+  max-width: 520px;
+  line-height: 2;
+  margin: 25px 0 35px;
+  font-size: 16px;
+}
+
+.sar-hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.sar-gold-btn {
+  display: inline-block;
+  background: #d4af37;
+  color: #080808;
+  padding: 16px 25px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sar-gold-btn:hover {
+  background: white;
+  color: black;
+  transform: translateY(-4px);
+}
+
+.sar-outline-btn {
+  display: inline-block;
+  border: 1px solid #d4af37;
+  color: white;
+  padding: 16px 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sar-outline-btn:hover {
+  background: #d4af37;
+  color: black;
+}
+
+/* INTRO SECTION */
+
+.sar-intro-section {
+  background: #101010;
+  padding: 100px 15px;
+}
+
+.sar-section-heading {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 4vw, 43px);
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.sar-intro-text {
+  color: #999;
+  max-width: 720px;
+  margin: auto;
+  line-height: 2;
+  font-size: 15px;
+}
+
+.sar-text-link {
+  display: inline-block;
+  color: #d4af37;
+  margin-top: 30px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* FEATURED FOOD */
+
+.sar-featured-section {
+  background: #080808;
+  padding: 90px 15px;
+}
+
+.sar-food-card {
+  background: #151515;
+  border: 1px solid #292929;
+  height: 100%;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.sar-food-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4af37;
+}
+
+.sar-food-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.sar-food-card:hover img {
+  transform: scale(1.06);
+}
+
+.sar-food-info {
+  padding: 25px;
+}
+
+.sar-food-info h4 {
+  color: #d4af37;
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+
+.sar-food-info p {
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .sar-hero,
+  .sar-hero-overlay {
+    min-height: 580px;
+    background-attachment: scroll;
+  }
+
+  .sar-hero h1 {
+    font-size: 48px;
+  }
+
+  .sar-intro-section,
+  .sar-featured-section {
+    padding: 65px 15px;
+  }
+}
+
+
+/* ABOUT HERO */
+
+.sar-about-hero {
+  background: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800") center/cover;
+}
+
+.sar-about-overlay {
+  background: rgba(0,0,0,0.78);
+  padding: 110px 15px;
+}
+
+.sar-about-hero h1 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: clamp(45px, 7vw, 75px);
+  letter-spacing: 5px;
+}
+
+.sar-about-hero h1 span {
+  color: #d4af37;
+}
+
+.sar-about-hero p:last-child {
+  color: #ccc;
+  letter-spacing: 2px;
+}
+
+/* STORY */
+
+.sar-story-section {
+  background: #101010;
+  padding: 100px 15px;
+}
+
+.sar-story-image {
+  position: relative;
+}
+
+.sar-story-image img {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  border: 1px solid #d4af37;
+}
+
+.sar-image-tag {
+  position: absolute;
+  bottom: 20px;
+  right: -15px;
+  background: #d4af37;
+  color: #080808;
+  padding: 15px 25px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.sar-story-heading {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.3;
+  margin-bottom: 25px;
+}
+
+.sar-story-heading span {
+  display: block;
+  color: #d4af37;
+}
+
+.sar-story-text {
+  color: #999;
+  line-height: 2;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* EXPERIENCE */
+
+.sar-experience-section {
+  background: #080808;
+  padding: 100px 15px;
+}
+
+.sar-experience-card {
+  background: #151515;
+  border: 1px solid #292929;
+  padding: 45px 25px;
+  text-align: center;
+  height: 100%;
+  transition: 0.4s;
+}
+
+.sar-experience-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4af37;
+  background: #1c1a13;
+}
+
+.sar-experience-card i {
+  color: #d4af37;
+  font-size: 42px;
+  margin-bottom: 25px;
+  display: inline-block;
+}
+
+.sar-experience-card h4 {
+  color: white;
+  font-family: Georgia, serif;
+  margin-bottom: 15px;
+}
+
+.sar-experience-card p {
+  color: #999;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* CHEF SECTION */
+
+.sar-chef-section {
+  background: #101010;
+  padding: 100px 15px;
+}
+
+.sar-chef-image {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border: 1px solid #d4af37;
+}
+
+@media (max-width: 768px) {
+  .sar-story-section,
+  .sar-experience-section,
+  .sar-chef-section {
+    padding: 65px 15px;
+  }
+
+  .sar-story-image img {
+    height: 350px;
+  }
+
+  .sar-image-tag {
+    right: 0;
+  }
+
+  .sar-chef-image {
+    height: 330px;
+  }
+}
+
+
+
+/* MENU HERO */
+
+.sar-menu-hero {
+  background: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800") center/cover;
+  text-align: center;
+}
+
+.sar-menu-overlay {
+  background: rgba(0,0,0,0.78);
+  padding: 110px 15px;
+}
+
+.sar-menu-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(45px, 7vw, 75px);
+  color: white;
+  letter-spacing: 5px;
+}
+
+.sar-menu-hero h1 span {
+  color: #d4af37;
+}
+
+.sar-menu-hero p:last-child {
+  color: #ccc;
+  letter-spacing: 2px;
+}
+
+/* MENU SECTION */
+
+.sar-menu-section {
+  background: #0b0b0b;
+  padding: 90px 15px;
+}
+
+.sar-menu-heading {
+  margin-bottom: 45px;
+}
+
+.sar-menu-heading > p:last-child {
+  color: #999;
+}
+
+/* CART SUMMARY */
+
+.sar-cart-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  background: #171717;
+  border: 1px solid #39301b;
+  padding: 20px 25px;
+  margin-bottom: 35px;
+  color: #d4af37;
+}
+
+.sar-cart-summary strong {
+  color: white;
+}
+
+.sar-cart-summary i {
+  margin-right: 8px;
+}
+
+/* FILTERS */
+
+.sar-menu-filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 45px;
+}
+
+.sar-menu-filters button {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: white;
+  padding: 12px 25px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.sar-menu-filters button:hover,
+.sar-menu-filters button.active {
+  background: #d4af37;
+  color: #080808;
+}
+
+/* FOOD CARDS */
+
+.sar-menu-card {
+  background: #171717;
+  border: 1px solid #292929;
+  height: 100%;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.sar-menu-card:hover {
+  transform: translateY(-9px);
+  border-color: #d4af37;
+  box-shadow: 0 15px 35px rgba(212,175,55,0.12);
+}
+
+.sar-menu-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.sar-menu-img img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.sar-menu-card:hover .sar-menu-img img {
+  transform: scale(1.08);
+}
+
+.sar-food-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #d4af37;
+  color: #080808;
+  padding: 7px 13px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sar-menu-card-body {
+  padding: 22px;
+}
+
+.sar-food-rating {
+  color: #d4af37;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.sar-food-rating i {
+  margin-right: 7px;
+}
+
+.sar-menu-card-body h4 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.sar-menu-card-body p {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 45px;
+}
+
+.sar-food-bottom {
+  border-top: 1px solid #333;
+  padding-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sar-food-bottom strong {
+  color: #d4af37;
+  font-size: 17px;
+}
+
+.sar-food-bottom button {
+  background: #d4af37;
+  border: none;
+  padding: 10px 15px;
+  font-weight: 700;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.sar-food-bottom button:hover {
+  background: white;
+}
+
+@media (max-width: 576px) {
+  .sar-menu-section {
+    padding: 60px 12px;
+  }
+
+  .sar-cart-summary {
+    padding: 15px;
+  }
+
+  .sar-menu-filters button {
+    padding: 10px 16px;
+  }
+}
